@@ -1,6 +1,6 @@
 # Google Mumbai Data Challenge 2026: Air Quality Mapping & Forecasting
 
-**1st place overall** in the [Google Mumbai Data Challenge 2026](https://zindi.africa), delivered by Beyond.Representation
+**1st place overall** in the [Google Mumbai Data Challenge 2026](https://zindi.world/competitions/google-mumbai-data-challenge), delivered by Beyond.Representation
 with Google and Zindi. Winners announced at The Quorum, Mumbai, on 19 November 2026.
 
 This repository holds the **winning solution**: the exact code, documentation and submission file that went through Zindi's
@@ -59,7 +59,7 @@ Full details (data cleaning, features, models, validation, run time, results): *
    ```bash
    pip install -r requirements.txt
    ```
-2. Download the competition files from Zindi and put them in `data/`: `Train.csv`, `Test.csv`, `SampleSubmission.csv`,
+2. Download the competition files from [Zindi](https://zindi.world/competitions/google-mumbai-data-challenge) and put them in `data/`: `Train.csv`, `Test.csv`, `SampleSubmission.csv`,
    `Stations.csv` and `AdditionalHistory.zip`. They are not included here (Zindi's rules).
 3. Run (about 35 minutes on 4 CPU cores):
    ```bash

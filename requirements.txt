@@ -1,0 +1,8 @@
+# Python 3.13.18 (CPU). Exact versions used for the submitted file on 10 Nov 2026.
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10

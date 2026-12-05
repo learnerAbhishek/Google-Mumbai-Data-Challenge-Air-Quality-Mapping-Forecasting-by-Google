@@ -1,0 +1,81 @@
+GPU=False
+Train rows: 48,400 | last train hour (start): 2026-11-10 08:00:00
+                     min                 max  size
+scoring_block                                     
+private       2026-11-11 2026-11-12 23:00:00   192
+public        2026-10-22 2026-11-06 23:00:00   768
+unscored      2026-10-29 2026-11-20 23:00:00  1632
+History dir: <work>/repro_v6_full/out/_history
+observations: 262,095 in 41 series (dropped 19 > 1000.0)
+          size       mean
+series                   
+H24     173208  35.478566
+O         9125  28.660769
+S        79762  31.939215
+climatology years: [2018, 2019, 2020, 2024, 2025, 2026]
+feature grids built in 0.6s; grid = (41, 35665)
+training samples (main): 1,482,238  features: 33  (1.5s)
+training samples (short-horizon specialist, h <= 60): 1,506,336
+fold 2025-10-15: ref_base=139.33  ref_hod7=136.69  ref_clim=140.31  lgb_diff=136.93  lgb_ldiff=143.16  xgb_diff=136.05  cat_diff=133.48  mean_blend=137.00  [267s]
+fold 2025-11-05: ref_base=54.40  ref_hod7=54.87  ref_clim=53.08  lgb_diff=54.69  lgb_ldiff=56.44  xgb_diff=53.38  cat_diff=53.99  mean_blend=54.58  [546s]
+fold 2025-11-12: ref_base=88.41  ref_hod7=90.03  ref_clim=86.27  lgb_diff=91.89  lgb_ldiff=97.41  xgb_diff=91.17  cat_diff=94.22  mean_blend=93.38  [818s]
+fold 2025-11-19: ref_base=70.61  ref_hod7=74.10  ref_clim=70.15  lgb_diff=76.56  lgb_ldiff=85.43  xgb_diff=79.46  cat_diff=82.28  mean_blend=80.24  [1085s]
+fold 2025-12-10: ref_base=19.73  ref_hod7=26.07  ref_clim=19.44  lgb_diff=26.29  lgb_ldiff=26.44  xgb_diff=23.02  cat_diff=26.55  mean_blend=25.16  [1367s]
+fold 2026-01-14: no eval data, skipped
+fold 2026-02-11: ref_base=14.46  ref_hod7=13.46  ref_clim=15.05  lgb_diff=14.01  lgb_ldiff=14.55  xgb_diff=14.17  cat_diff=16.61  mean_blend=14.40  [1642s]
+fold 2026-10-10: ref_base=12.58  ref_hod7=12.28  ref_clim=10.79  lgb_diff=14.18  lgb_ldiff=12.52  xgb_diff=15.20  cat_diff=18.44  mean_blend=14.17  [1940s]
+fold 2026-10-17: ref_base=15.57  ref_hod7=15.96  ref_clim=18.33  lgb_diff=15.05  lgb_ldiff=17.56  xgb_diff=13.42  cat_diff=11.32  mean_blend=13.74  [2237s]
+fold 2026-10-26: ref_base=24.56  ref_hod7=24.47  ref_clim=23.88  lgb_diff=18.79  lgb_ldiff=13.29  xgb_diff=21.63  cat_diff=20.56  mean_blend=18.34  [2553s]
+
+RMSE per fold:
+            ref_base  ref_hod7  ref_clim  lgb_diff  lgb_ldiff  xgb_diff  cat_diff  mean_blend   blend
+fold                                                                                                 
+2025-10-15    139.33    136.69    140.31    136.93     143.16    136.05    133.48      137.00  137.63
+2025-11-05     54.40     54.87     53.08     54.69      56.44     53.38     53.99       54.58   53.84
+2025-11-12     88.41     90.03     86.27     91.89      97.41     91.17     94.22       93.38   89.74
+2025-11-19     70.61     74.10     70.15     76.56      85.43     79.46     82.28       80.24   74.62
+2025-12-10     19.73     26.07     19.44     26.29      26.44     23.02     26.55       25.16   21.20
+2026-02-11     14.46     13.46     15.05     14.01      14.55     14.17     16.61       14.40   14.19
+2026-10-10     12.58     12.28     10.79     14.18      12.52     15.20     18.44       14.17   12.06
+2026-10-17     15.57     15.96     18.33     15.05      17.56     13.42     11.32       13.74   15.59
+2026-10-26     24.56     24.47     23.88     18.79      13.29     21.63     20.56       18.34   20.69
+blend weights: {'lgb_diff': 0.25, 'lgb_ldiff': 0.25, 'xgb_diff': 0.25, 'cat_diff': 0.25, 'ref_base': 0.0, 'ref_hod7': 0.0, 'ref_clim': 0.0}
+            headline_recent_folds  mean_fold_rmse  pooled_rmse
+ref_base                   16.793          48.851       59.934
+ref_hod7                   16.545          49.771       60.307
+ref_clim                   17.014          48.590       59.695
+lgb_diff                   15.510          49.823       60.728
+lgb_ldiff                  14.478          51.866       64.061
+xgb_diff                   16.105          49.722       60.616
+cat_diff                   16.733          50.827       61.202
+mean_blend                 15.163          50.113          NaN
+blend                      15.633          48.841       60.048
+
+per station (blend):
+               n    rmse  y_mean
+station                         
+S_11606    347.0   17.93   55.33
+S_11611    394.0   36.08   63.73
+S_3409510  349.0   22.28   50.57
+S_3409511  392.0  107.69   91.97
+model_used     main  short
+scoring_block             
+private          12    180
+public            0    768
+unscored        768    864
+missing-hours fix: 200 rows re-drawn (private: 16); mean change on fixed rows -1.8 ug/m3
+               min  max
+scoring_block          
+private         16   63
+public           1    1
+unscored         1  255
+         lgb_diff  lgb_ldiff   xgb_diff  cat_diff   ref_base   ref_hod7   ref_clim  clim_ratio  blend
+station                                                                                              
+11606       53.97      48.83  55.189999     49.57  52.820000  52.840000  57.240002        1.08  54.99
+11611       91.15      66.00  85.339996     82.42  74.339996  74.370003  80.570000        1.08  86.29
+3409510     41.50      32.69  46.029999     40.52  51.639999  52.070000  55.959999        1.08  46.34
+3409511     86.48      66.00  83.220001     78.81  79.849998  80.129997  86.529999        1.08  86.09
+saved <work>/repro_v6_full/out/runs/20261116_041029_v6_shrink_k
+                        run_id  cv_headline  cv_ref_base_headline  cv_blend_mean_fold  private_mean_pred                             submission_file
+0  20261116_041029_v6_shrink_k       15.633               16.7928             48.8409              68.43  submission_20261116_041029_v6_shrink_k.csv
+exit 0

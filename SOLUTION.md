@@ -261,7 +261,6 @@ The runner prints the same stage logs and writes `forecast.csv` and `submission.
 | `requirements.txt` | Exact library versions. |
 | `submission_v6_10Nov.csv` | The submitted file. |
 | `forecast_detail_v6_10Nov.csv` | The same forecast with station, hour and horizon. |
-| `log_v6_10Nov.txt` | Log of the 10 Nov run. `log_full_notebook.txt`: log of the full notebook run on 16 Nov. |
 | `architecture.png` | The diagram above. |
 
 ### Steps
@@ -363,4 +362,4 @@ Two Kaggle details matter. Kaggle **unpacks zip files** uploaded to a dataset, a
 5. Compare `/kaggle/working/out/submission.csv` with `submission_v6_10Nov.csv` using the check in step 5 above.
 
 **Alternative:** run the full notebook `mumbai_pm25_pipeline_v6.ipynb` (or `python mumbai_pm25_pipeline_v6.py`) with the same
-`MUMBAI_DATA_DIR`. It also runs the backtest, then writes `output/submission.csv` with the same values. Checked on 16 Nov: the full notebook's `submission.csv` is byte-for-byte identical to `submission_v6_10Nov.csv` (80 minutes on 4 CPU cores; log in `log_full_notebook.txt`).
+`MUMBAI_DATA_DIR`. It also runs the backtest, then writes `output/submission.csv` with the same values. Checked on 16 Nov: the full notebook's `submission.csv` is byte-for-byte identical to `submission_v6_10Nov.csv` (80 minutes on 4 CPU cores).

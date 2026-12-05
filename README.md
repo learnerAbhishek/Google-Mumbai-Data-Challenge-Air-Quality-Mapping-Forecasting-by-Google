@@ -84,7 +84,6 @@ rolling backtest and takes about 80 minutes.
 | `requirements.txt` | Exact library versions |
 | `submission_v6_10Nov.csv` | The winning submission |
 | `forecast_detail_v6_10Nov.csv` | The same forecast with station, hour and horizon |
-| `log_v6_10Nov.txt`, `log_full_notebook.txt` | Logs of the submission run and of a full notebook run |
 | `SOLUTION.md`, `Documentation_v6.pdf` | Full documentation, as submitted for code review |
 | `architecture.png` | Pipeline diagram |
 | `data/` | Where the Zindi files go (not included) |

@@ -42,8 +42,7 @@ with weather features. **v6 scored better on the private leaderboard and won.**
 - **Competition data only:** no weather or other external data. CPU only, fixed seeds, pinned library versions.
 
 Full details (data cleaning, features, models, validation, run time, results): **[SOLUTION.md](SOLUTION.md)** and
-[Documentation_v6.pdf](Documentation_v6.pdf). These were written for Zindi's code review, when the private leaderboard
-showed rank 3; the final results after code review placed this solution 1st.
+[Documentation_v6.pdf](Documentation_v6.pdf). These were written for Zindi's code review.
 
 ## Results
 

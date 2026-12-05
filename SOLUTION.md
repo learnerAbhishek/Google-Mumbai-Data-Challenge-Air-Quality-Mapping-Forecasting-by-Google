@@ -193,7 +193,7 @@ Also measured on a laptop (Intel Core i5-8250U, 4 cores / 8 threads, 8 GB RAM, U
 | Metric | Value |
 |---|---|
 | Public leaderboard (8–10 Nov window) | **74.602** |
-| Private leaderboard (11–12 Nov) | **rank #3** (Zindi's notification gave the rank only) |
+| Final result | **1st place overall** (final results, after code review) |
 | Dense backtest, 365 daily origins (≈270,000 forecast/actual pairs), RMSE May–Oct / Nov–Apr | 12.87 / 37.01 (13.08 / 38.64 without the horizon shrink) |
 | Data released after the forecast was made, 1–2 Nov 2026 | RMSE 6.53 |
 | Rolling backtest, 4 folds in 2026 (headline), RMSE | **15.63** vs 16.79 for the simple baseline `base` alone |

@@ -89,7 +89,13 @@ rolling backtest and takes about 80 minutes.
 | `SOLUTION.md`, `Documentation_v6.pdf` | Full documentation, as submitted for code review |
 | `architecture.png` | Pipeline diagram |
 | `data/` | Where the Zindi files go (not included) |
+| `LICENSE` | MIT License |
 
 ## Author
 
 Abhishek Singh. An AI coding assistant was used while writing and documenting the code.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The competition data is not covered: it belongs to Zindi and
+its partners and must be downloaded from Zindi under the competition rules.
